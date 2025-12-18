@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/chopdavishva-a11y/crud-app.git/static/css/main.e41f9524.css",
+    "main.js": "/chopdavishva-a11y/crud-app.git/static/js/main.83c7778a.js",
+    "index.html": "/chopdavishva-a11y/crud-app.git/index.html",
+    "main.e41f9524.css.map": "/chopdavishva-a11y/crud-app.git/static/css/main.e41f9524.css.map",
+    "main.83c7778a.js.map": "/chopdavishva-a11y/crud-app.git/static/js/main.83c7778a.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e41f9524.css",
+    "static/js/main.83c7778a.js"
+  ]
+}

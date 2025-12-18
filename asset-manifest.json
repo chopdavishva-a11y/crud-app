@@ -1,10 +1,10 @@
 {
   "files": {
-    "main.css": "/chopdavishva-a11y/crud-app.git/static/css/main.e41f9524.css",
-    "main.js": "/chopdavishva-a11y/crud-app.git/static/js/main.83c7778a.js",
-    "index.html": "/chopdavishva-a11y/crud-app.git/index.html",
-    "main.e41f9524.css.map": "/chopdavishva-a11y/crud-app.git/static/css/main.e41f9524.css.map",
-    "main.83c7778a.js.map": "/chopdavishva-a11y/crud-app.git/static/js/main.83c7778a.js.map"
+    "main.css": "/crud-app/static/css/main.e41f9524.css",
+    "main.js": "/crud-app/static/js/main.83c7778a.js",
+    "index.html": "/crud-app/index.html",
+    "main.e41f9524.css.map": "/crud-app/static/css/main.e41f9524.css.map",
+    "main.83c7778a.js.map": "/crud-app/static/js/main.83c7778a.js.map"
   },
   "entrypoints": [
     "static/css/main.e41f9524.css",
